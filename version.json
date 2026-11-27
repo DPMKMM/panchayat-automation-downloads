@@ -1,11 +1,11 @@
 {
-  "version": "1.1.5",
-  "downloadUrl": "https://www.panchayatautomation.in/download/DSC_Signer_Bundle_Softwares.exe",
-  "offlineDownloadUrl": "https://www.panchayatautomation.in/download/DSC_Signer_Bundle_Softwares_Offline.exe",
-  "sha256": "FEF38B9F4E95C9F4B2A1D4460980B070F6AC1A61317895E6A14BF985EC3189A8",
-  "sha256_offline": "A0852B06908B9465A1BB3AC9C15F35BFE9C1CE456FC236610ED16B2AB06F7ECA",
-  "size": 48962720,
-  "size_offline": 201832128,
-  "notice": "DSC Signer Bundle update: reliable automatic updates, background watchdog fixed, Contact admin button, optional officer details in Settings, and a clear Ready screen with Open UBD Portal and Open Internet Explorer, and asks who uses the PC after installation (optional, with Skip), and warns when the DSC certificate has expired or expires soon.",
-  "releaseNotes": "Update v1.1.5: updates verify correctly on all PCs, rejected packages are not re-downloaded, updates download in the background, the app closes properly to apply an update, the Installation ID shows as PA-DSC-XXXXXX, and a Contact admin button opens PanchayatAutomation Messages, officers can add their name, designation and place in Settings (optional), and once everything is installed the app opens on a Ready for digital signing screen with Open UBD Portal and Open Internet Explorer buttons; after installation it asks for the officer's details once, with a Skip option; the Ready screen warns when the DSC certificate on the token has expired or expires within 30 days."
+    "version":  "1.1.5.1",
+    "downloadUrl":  "https://www.panchayatautomation.in/download/DSC_Signer_Bundle_Softwares.exe",
+    "offlineDownloadUrl":  "https://www.panchayatautomation.in/download/DSC_Signer_Bundle_Softwares_Offline.exe",
+    "sha256":  "DF7E8BC3A1F114EF1F28024B8CEE9219B094AFC2C8F0F36F0DE38D666A4ADEA4",
+    "sha256_offline":  "8BCA2315EBB02C994B5BD3E74DF188BDB8594FFE70042FC168CC245AD4902C3E",
+    "size":  48964480,
+    "size_offline":  201837664,
+    "notice":  "DSC Signer Bundle 1.1.5.1: clear Ready screen, expired-certificate warning, saved token certificates cleared on unplug, background watcher starts with Windows.",
+    "releaseNotes":  "Update v1.1.5.1: the app opens on a Ready for digital signing screen with Open UBD Portal and Open Internet Explorer; it warns when the DSC certificate on the token has expired or expires within 30 days; certificates Windows saves from a USB token are removed automatically when the token is unplugged; the background token watcher now starts at every Windows sign-in (also on battery) and restarts if it stops; after installation it asks once who uses the PC (optional, with Skip); updates are checked from the public downloads page."
 }
