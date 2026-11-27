@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.5.1",
-    "downloadUrl":  "https://www.panchayatautomation.in/download/DSC_Signer_Bundle_Softwares.exe",
-    "offlineDownloadUrl":  "https://www.panchayatautomation.in/download/DSC_Signer_Bundle_Softwares_Offline.exe",
-    "sha256":  "DF7E8BC3A1F114EF1F28024B8CEE9219B094AFC2C8F0F36F0DE38D666A4ADEA4",
-    "sha256_offline":  "8BCA2315EBB02C994B5BD3E74DF188BDB8594FFE70042FC168CC245AD4902C3E",
-    "size":  48964480,
-    "size_offline":  201837664,
-    "notice":  "DSC Signer Bundle 1.1.5.1: clear Ready screen, expired-certificate warning, saved token certificates cleared on unplug, background watcher starts with Windows.",
-    "releaseNotes":  "Update v1.1.5.1: the app opens on a Ready for digital signing screen with Open UBD Portal and Open Internet Explorer; it warns when the DSC certificate on the token has expired or expires within 30 days; certificates Windows saves from a USB token are removed automatically when the token is unplugged; the background token watcher now starts at every Windows sign-in (also on battery) and restarts if it stops; after installation it asks once who uses the PC (optional, with Skip); updates are checked from the public downloads page."
+    "version":  "1.2.0",
+    "downloadUrl":  "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
+    "offlineDownloadUrl":  "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
+    "sha256":  "F812006CCEF0982066485765942B1D63A22FE976E6BE82CD1566C9C7ED3C0C4D",
+    "sha256_offline":  "427FF07380C421D7B146BE4A0D564C8C05733B9ACDA0CA09D8286FAFC1D2ED3A",
+    "size":  48965896,
+    "size_offline":  201825184,
+    "notice":  "DSC Signer Bundle is now SignReady (DSC Setup Toolkit) 1.2.0. Updating replaces the old app automatically; your settings and installed DSC software are kept.",
+    "releaseNotes":  "Update v1.2.0: DSC Signer Bundle Softwares is renamed SignReady - DSC Setup Toolkit by Panchayat Automation. The installer closes the running old app, removes the old DSC Signer Bundle program, shortcuts and background task, and installs SignReady in its place. Java, NICDSign, NIC DigiSigner and token drivers stay installed; your PC registration and details are kept."
 }
