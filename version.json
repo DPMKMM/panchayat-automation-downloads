@@ -1,11 +1,11 @@
 {
-    "version":  "1.2.0",
+    "version":  "1.2.0.1",
     "downloadUrl":  "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "offlineDownloadUrl":  "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "sha256":  "F812006CCEF0982066485765942B1D63A22FE976E6BE82CD1566C9C7ED3C0C4D",
-    "sha256_offline":  "427FF07380C421D7B146BE4A0D564C8C05733B9ACDA0CA09D8286FAFC1D2ED3A",
-    "size":  48965896,
-    "size_offline":  201825184,
-    "notice":  "DSC Signer Bundle is now SignReady (DSC Setup Toolkit) 1.2.0. Updating replaces the old app automatically; your settings and installed DSC software are kept.",
-    "releaseNotes":  "Update v1.2.0: DSC Signer Bundle Softwares is renamed SignReady - DSC Setup Toolkit by Panchayat Automation. The installer closes the running old app, removes the old DSC Signer Bundle program, shortcuts and background task, and installs SignReady in its place. Java, NICDSign, NIC DigiSigner and token drivers stay installed; your PC registration and details are kept."
+    "sha256":  "FE2907D3E44DCA158A751CDF135CBAB4235A55731410C6D4AF02061062140389",
+    "sha256_offline":  "72FD12E04B9725F2110713C9F0FBFDD048459C16EE51342B39B9714A1FED4AC6",
+    "size":  48966368,
+    "size_offline":  201828320,
+    "notice":  "SignReady 1.2.0.1: small update. Your settings and installed DSC software are kept.",
+    "releaseNotes":  "Update v1.2.0.1: when SignReady is uninstalled from a PC, it tells PanchayatAutomation, so the admin panel shows that PC as Uninstalled. Installing it again shows the PC as installed again. Java, NICDSign, NIC DigiSigner and token drivers stay installed; your PC registration and details are kept."
 }
