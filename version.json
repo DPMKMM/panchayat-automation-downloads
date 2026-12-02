@@ -1,11 +1,11 @@
 {
-    "version":  "1.2.0.1",
+    "version":  "1.2.0.2",
     "downloadUrl":  "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "offlineDownloadUrl":  "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "sha256":  "FE2907D3E44DCA158A751CDF135CBAB4235A55731410C6D4AF02061062140389",
-    "sha256_offline":  "72FD12E04B9725F2110713C9F0FBFDD048459C16EE51342B39B9714A1FED4AC6",
-    "size":  48966368,
-    "size_offline":  201828320,
-    "notice":  "SignReady 1.2.0.1: small update. Your settings and installed DSC software are kept.",
-    "releaseNotes":  "Update v1.2.0.1: when SignReady is uninstalled from a PC, it tells PanchayatAutomation, so the admin panel shows that PC as Uninstalled. Installing it again shows the PC as installed again. Java, NICDSign, NIC DigiSigner and token drivers stay installed; your PC registration and details are kept."
+    "sha256":  "D28F43BADEA3D788E9A3A33380D91CA0A902BC7825F5BF9D8CC9E8DE4810A8C5",
+    "sha256_offline":  "12993AF9EEBA8573B06F0DF2F5A06D867FCCA0CABCDD08F217DF33B3FD3E45B6",
+    "size":  66997520,
+    "size_offline":  316300896,
+    "notice":  "SignReady 1.2.0.2: NIC DigiSigner V15 and installation fixes. Your settings and installed DSC software are kept.",
+    "releaseNotes":  "Update v1.2.0.2: updates NIC-AP-DIGISIGNER to V15 (SHA-256) on 64-bit Windows, removing the old version first. .NET 4.8 download fixed (and included in the Offline setup). Visual C++ x86 and the token CA certificates now install silently with no prompts. Opening SignReady again brings the open window to the front instead of starting another copy. Token driver clean-up now stops the driver's background programs first, fixing the ProxKey 'Verify signature(watchsafe.ini) failed' message after reinstall. Your PC registration and details are kept."
 }
