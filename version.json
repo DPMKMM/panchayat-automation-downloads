@@ -2,10 +2,10 @@
     "version":  "1.2.0.3",
     "downloadUrl":  "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "offlineDownloadUrl":  "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "sha256":  "896C3D0B58C578F94D5D6B4EA8B19631C5AACDF59536195302F19BBDB1D0CF1D",
-    "sha256_offline":  "BA522838AD437819C7AD48A60DBCFB905584DE99C64E8D74095D5F4F06B7D305",
-    "size":  67001320,
-    "size_offline":  316312056,
+    "sha256":  "11ACE5D43A91278517310CD41A7BED93322785BEB398A046B32B0B85912BB7C8",
+    "sha256_offline":  "A75CB3C19F4103F8EFD6FE9360DF8176BE1F61FED709A9E4E4228E5F7CBD1920",
+    "size":  67001592,
+    "size_offline":  316299560,
     "notice":  "SignReady 1.2.0.3: UBD Internet Options fixes and token popup fix. Your settings and installed DSC software are kept.",
-    "releaseNotes":  "Update v1.2.0.3: ActiveX settings for Trusted Sites, Local intranet and Internet are set to the values NIC recommends (\u0027Initialize and script ActiveX controls not marked as safe\u0027 set to Prompt). After installing UBD, SignReady asks whether signing works; if not, \u0027Method 2\u0027 applies alternative Internet Options settings (registry only, backed up first, and can be switched back). The token popup now shows reliably on plug-in even when SignReady is closed. The ready screen is cleaner after installation. Your PC registration and details are kept."
+    "releaseNotes":  "Update v1.2.0.3: ActiveX settings for Trusted Sites, Local intranet and Internet are set to the values NIC recommends (\u0027Initialize and script ActiveX controls not marked as safe\u0027 set to Prompt). After installing UBD, SignReady asks whether signing works; if not, \u0027Method 2\u0027 applies alternative Internet Options settings (registry only, backed up first, and can be switched back). The token popup now shows reliably on plug-in even when SignReady is closed. Cleaner screens: the installation screen shows only what is needed, tools sit in their own row after installation, and the window size fits the screen. Your PC registration and details are kept."
 }
