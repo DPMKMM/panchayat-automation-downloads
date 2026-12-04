@@ -1,0 +1,23 @@
+{
+    "version": "1.2.0.4",
+    "downloadUrl": "https://www.panchayatautomation.in/download/SignReady_CSP140_3_Setup.exe",
+    "offlineDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_CSP140_3_Setup_Offline.exe",
+    "sha256": "A984A6F2DA3C5B17688AC8C7D8579D46CCB3CA8D19108ED434A72FA3E269D78B",
+    "sha256_offline": "57131DE59C25DE928813D507BFEC2A756CC10D79FBE13AFAF28B95C71BE6066E",
+    "size": 67005336,
+    "size_offline": 316302584,
+    "standardDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
+    "standardOfflineDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
+    "standardSha256": "86164750944B76B75D5F6FC500B6A6C47FE7444B0D9EEBF89539A9A9BA2FDB38",
+    "standardSha256Offline": "ACFE591D9C95B0216B62B4811B0BE05F57B37ED87C02F0CD5063C036972EEDDC",
+    "standardSize": 66986544,
+    "standardSizeOffline": 316278072,
+    "csp1403DownloadUrl": "https://www.panchayatautomation.in/download/SignReady_CSP140_3_Setup.exe",
+    "csp1403OfflineDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_CSP140_3_Setup_Offline.exe",
+    "csp1403Sha256": "A984A6F2DA3C5B17688AC8C7D8579D46CCB3CA8D19108ED434A72FA3E269D78B",
+    "csp1403Sha256Offline": "57131DE59C25DE928813D507BFEC2A756CC10D79FBE13AFAF28B95C71BE6066E",
+    "csp1403Size": 67005336,
+    "csp1403SizeOffline": 316302584,
+    "notice": "SignReady v1.2.0.4 (Only for New CSP 140-3 Tokens): Uses NIC-AP-DIGISIGNER v1.0.15 MSI and latest V15 SignatureDemoLib.dll for FIPS/CSP 140-3 tokens.",
+    "releaseNotes": "Release v1.2.0.4: Dedicated New CSP 140-3 Tokens edition using NIC-AP-DIGISIGNER-SHA256-WINDOWS-V15.msi (v1.0.15) and latest V15 SignatureDemoLib.dll, with interactive token edition prompt during updates."
+}
