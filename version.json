@@ -2,10 +2,10 @@
     "version":  "1.2.0.3",
     "downloadUrl":  "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "offlineDownloadUrl":  "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "sha256":  "439647DE591F698E0982C5C140E36B83B37F7F54BFE160957953334337C78EFF",
-    "sha256_offline":  "8D8A585DA06A2CB5B1E25C057C054EBC50E26A117F7821EABD0228A970C59E66",
-    "size":  67001472,
-    "size_offline":  316303504,
+    "sha256":  "A7B5D496530893A19916AD310E0CA0618E620D0BB7B87F098AF1F32A9A22E60D",
+    "sha256_offline":  "5F3951431A6638F1B8C27AD71D183A0DA9CF7FECD5D958F87F0044F5E3B38BE9",
+    "size":  67004304,
+    "size_offline":  316299688,
     "notice":  "SignReady 1.2.0.3: UBD Internet Options fixes and token popup fix. Your settings and installed DSC software are kept.",
-    "releaseNotes":  "Update v1.2.0.3: ActiveX settings for Trusted Sites, Local intranet and Internet are set to the values NIC recommends (\u0027Initialize and script ActiveX controls not marked as safe\u0027 set to Prompt). After installing UBD, SignReady asks whether signing works; if not, \u0027Method 2\u0027 applies alternative Internet Options settings (registry only, backed up first, and can be switched back). The token popup now shows reliably on plug-in even when SignReady is closed. Cleaner screens: the installation screen shows only what is needed, tools sit in their own row after installation, and the window size fits the screen. Your PC registration and details are kept."
+    "releaseNotes":  "Update v1.2.0.3: ActiveX settings for Trusted Sites, Local intranet and Internet are set to the values NIC recommends (\u0027Initialize and script ActiveX controls not marked as safe\u0027 set to Prompt). After installing UBD, SignReady asks whether signing works; if not, \u0027Method 2\u0027 applies alternative Internet Options settings (registry only, backed up first, and can be switched back). The token popup now shows reliably on plug-in even when SignReady is closed. Cleaner screens: the installation screen shows only what is needed, tools sit in their own row after installation, the window fits the screen with the Install buttons always visible (including 1366 x 768), and SignReady opens faster on Windows 7. Your PC registration and details are kept."
 }
