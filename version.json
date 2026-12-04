@@ -1,11 +1,11 @@
 {
-    "version":  "1.2.0.3",
+    "version":  "1.2.0.4",
     "downloadUrl":  "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "offlineDownloadUrl":  "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "sha256":  "A7B5D496530893A19916AD310E0CA0618E620D0BB7B87F098AF1F32A9A22E60D",
-    "sha256_offline":  "5F3951431A6638F1B8C27AD71D183A0DA9CF7FECD5D958F87F0044F5E3B38BE9",
-    "size":  67004304,
-    "size_offline":  316299688,
-    "notice":  "SignReady 1.2.0.3: UBD Internet Options fixes and token popup fix. Your settings and installed DSC software are kept.",
-    "releaseNotes":  "Update v1.2.0.3: ActiveX settings for Trusted Sites, Local intranet and Internet are set to the values NIC recommends (\u0027Initialize and script ActiveX controls not marked as safe\u0027 set to Prompt). After installing UBD, SignReady asks whether signing works; if not, \u0027Method 2\u0027 applies alternative Internet Options settings (registry only, backed up first, and can be switched back). The token popup now shows reliably on plug-in even when SignReady is closed. Cleaner screens: the installation screen shows only what is needed, tools sit in their own row after installation, the window fits the screen with the Install buttons always visible (including 1366 x 768), and SignReady opens faster on Windows 7. Your PC registration and details are kept."
+    "sha256":  "809AF285D52784D119BA9054A24A1A769B9CA3D21064BE31E0A6F217813B0ED0",
+    "sha256_offline":  "CCDF85A21AC1EC1330F97BFE436BD879393A06C78290B8993342376C9BC419B4",
+    "size":  66985040,
+    "size_offline":  316278616,
+    "notice":  "SignReady 1.2.0.4: Restored NIC-AP-DIGISIGNER (v1.0.0) and classic SignatureDemoLib compatibility. Your settings and installed DSC software are kept.",
+    "releaseNotes":  "Update v1.2.0.4: Uses the standard NIC-AP-DIGISIGNER (v1.0.0) MSI and the classic SignatureDemoLib.dll for UBD Portal signing compatibility, while keeping all UBD Internet Options, token popup, and Windows 7/10/11 fixes. Your PC registration and details are kept."
 }
