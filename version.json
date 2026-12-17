@@ -1,18 +1,18 @@
 {
     "version": "2.0.1.1",
-    "build": "2026.12.16-R2",
+    "build": "2026.12.17-R6",
     "downloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "offlineDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "sha256": "246391BBC0E490E279FCFF1CF642BBC92A51B00E8BB6EFBD7D0C7C422807DB3E",
-    "sha256_offline": "66B1EDF17E6F33AE803AB4C2F37939A9F4CCF0AB1B95D33CA6E21DB7755FE596",
-    "size": 85525448,
-    "size_offline": 259386760,
+    "sha256": "9A4A1D6C50AB18D5D62DA87068D17C07D94E2B318E76A9244A49699A73409F91",
+    "sha256_offline": "7E56908BD6D2135D017B7D6BC159EC3A1BC9B90BAB8509FB4569AC85308C716C",
+    "size": 85537976,
+    "size_offline": 259400744,
     "standardDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "standardOfflineDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "standardSha256": "246391BBC0E490E279FCFF1CF642BBC92A51B00E8BB6EFBD7D0C7C422807DB3E",
-    "standardSha256Offline": "66B1EDF17E6F33AE803AB4C2F37939A9F4CCF0AB1B95D33CA6E21DB7755FE596",
-    "standardSize": 85525448,
-    "standardSizeOffline": 259386760,
+    "standardSha256": "9A4A1D6C50AB18D5D62DA87068D17C07D94E2B318E76A9244A49699A73409F91",
+    "standardSha256Offline": "7E56908BD6D2135D017B7D6BC159EC3A1BC9B90BAB8509FB4569AC85308C716C",
+    "standardSize": 85537976,
+    "standardSizeOffline": 259400744,
     "notice": "SignReady keeps itself up to date automatically: improvements and fixes install quietly in the background with progress shown at the bottom of the window, with no reinstall needed.",
-    "releaseNotes": "This background update improves digital-signature token reliability. Some PCs saw a signing error the first time a token was used after the token's security software reset its stored key; SignReady now re-links to the token automatically so signing continues without that error. The update is verified (SHA-256 and digitally signed) before it is applied and installs in the background with progress shown at the bottom of the window - you do not need to download or reinstall anything."
+    "releaseNotes": "This background update makes UBD token work simpler and more reliable. SignReady now keeps a single UBD signer on the PC; it checks the PC's date, time and time zone (India Standard Time) and corrects them, with a new Date & time (IST) button in Tools; Read Token in Token Number Registration now works on Windows 7 and 8 PCs, both in the IE view and from the desktop IE shortcut; update downloads always show their progress percentage; and a startup error on some Windows 7 PCs is fixed. The update is verified (SHA-256 and digitally signed) before it is applied and installs in the background with progress shown at the bottom of the window - you do not need to download or reinstall anything."
 }
