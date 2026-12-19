@@ -1,18 +1,18 @@
 {
     "version": "2.0.1.1",
-    "build": "2026.12.17-R6",
+    "build": "2026.12.19-R8",
     "downloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "offlineDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "sha256": "9A4A1D6C50AB18D5D62DA87068D17C07D94E2B318E76A9244A49699A73409F91",
-    "sha256_offline": "7E56908BD6D2135D017B7D6BC159EC3A1BC9B90BAB8509FB4569AC85308C716C",
-    "size": 85537976,
-    "size_offline": 259400744,
+    "sha256": "F7B398269B1BD1954D63A54E60D86FD49FB53766ADAEAA3D772ED3A9810FDD47",
+    "sha256_offline": "8645AD547794ACCCE39253A32110D159C699276C88013D8DE965BE894CBEA25D",
+    "size": 13959000,
+    "size_offline": 239124632,
     "standardDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "standardOfflineDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "standardSha256": "9A4A1D6C50AB18D5D62DA87068D17C07D94E2B318E76A9244A49699A73409F91",
-    "standardSha256Offline": "7E56908BD6D2135D017B7D6BC159EC3A1BC9B90BAB8509FB4569AC85308C716C",
-    "standardSize": 85537976,
-    "standardSizeOffline": 259400744,
+    "standardSha256": "F7B398269B1BD1954D63A54E60D86FD49FB53766ADAEAA3D772ED3A9810FDD47",
+    "standardSha256Offline": "8645AD547794ACCCE39253A32110D159C699276C88013D8DE965BE894CBEA25D",
+    "standardSize": 13959000,
+    "standardSizeOffline": 239124632,
     "notice": "SignReady keeps itself up to date automatically: improvements and fixes install quietly in the background with progress shown at the bottom of the window, with no reinstall needed.",
-    "releaseNotes": "This background update makes UBD token work simpler and more reliable. SignReady now keeps a single UBD signer on the PC; it checks the PC's date, time and time zone (India Standard Time) and corrects them, with a new Date & time (IST) button in Tools; Read Token in Token Number Registration now works on Windows 7 and 8 PCs, both in the IE view and from the desktop IE shortcut; update downloads always show their progress percentage; and a startup error on some Windows 7 PCs is fixed. The update is verified (SHA-256 and digitally signed) before it is applied and installs in the background with progress shown at the bottom of the window - you do not need to download or reinstall anything."
+    "releaseNotes": "SignReady now opens the Telangana UBD Portal inside a built-in IE11-compatible UBD Browser with live portal status and top-right DSC token status, adds one-click Send Logs across Support/Settings/Logs to help diagnose token issues faster, and replaces legacy Installation IDs with a consistent hardware-based PC ID across updates and Windows reinstalls (alongside all single-signer v1.0.20, IST clock sync, and Windows 7/8 Read Token fixes)."
 }
