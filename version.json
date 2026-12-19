@@ -1,18 +1,18 @@
 {
     "version": "2.0.1.1",
-    "build": "2026.12.20-R1",
+    "build": "2026.12.20-R2",
     "downloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "offlineDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "sha256": "6970F1939C1843C4D03BA8B6E833FC48E8AFA0CE1AA6736FFB950CD961B78FC4",
-    "sha256_offline": "1865DEE4E89DAAED3117AA0D1C63E023F3661AB1386351963DD245AA2AE0C40A",
-    "size": 13964344,
-    "size_offline": 239125368,
+    "sha256": "8C3048BA44730A661EB09C04B39A7C166E00D058C12591ADD6ADA85A182EE166",
+    "sha256_offline": "8823A9995FFC735C563B87F5ABA4F66AC9BC5078F8617D992C0A28FFBA440698",
+    "size": 13963928,
+    "size_offline": 239126944,
     "standardDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "standardOfflineDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "standardSha256": "6970F1939C1843C4D03BA8B6E833FC48E8AFA0CE1AA6736FFB950CD961B78FC4",
-    "standardSha256Offline": "1865DEE4E89DAAED3117AA0D1C63E023F3661AB1386351963DD245AA2AE0C40A",
-    "standardSize": 13964344,
-    "standardSizeOffline": 239125368,
+    "standardSha256": "8C3048BA44730A661EB09C04B39A7C166E00D058C12591ADD6ADA85A182EE166",
+    "standardSha256Offline": "8823A9995FFC735C563B87F5ABA4F66AC9BC5078F8617D992C0A28FFBA440698",
+    "standardSize": 13963928,
+    "standardSizeOffline": 239126944,
     "notice": "SignReady keeps itself up to date automatically: improvements and fixes install quietly in the background with progress shown at the bottom of the window, with no reinstall needed.",
-    "releaseNotes": "SignReady now maximizes cleanly inside your screen work area (keeping the status bar above the taskbar and preventing UBD Login edge clipping on 125%+ DPI displays), adds toolbar Zoom In/Out & Auto-Fit reset controls in UBD Browser, displays live Portal Status on Home, adds one-click Send Logs across Support/Settings/Logs, and keeps a consistent hardware-based Installation ID across updates and Windows reinstalls."
+    "releaseNotes": "SignReady now maximizes cleanly inside your screen work area (keeping the status bar above the taskbar and preventing UBD Login edge clipping on 125%+ DPI displays), adds toolbar Zoom In/Out & Auto-Fit reset controls in UBD Browser, displays the complete version and build ID (v2.0.1.1 (2026.12.20-R2)) across footer and Settings, shows live Portal Status on Home, adds one-click Send Logs across Support/Settings/Logs, and keeps a consistent hardware-based Installation ID across updates and Windows reinstalls."
 }
