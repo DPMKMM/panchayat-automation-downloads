@@ -1,18 +1,18 @@
 {
     "version": "2.0.1.1",
-    "build": "2026.12.19-R8",
+    "build": "2026.12.19-R9",
     "downloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "offlineDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "sha256": "F7B398269B1BD1954D63A54E60D86FD49FB53766ADAEAA3D772ED3A9810FDD47",
-    "sha256_offline": "8645AD547794ACCCE39253A32110D159C699276C88013D8DE965BE894CBEA25D",
-    "size": 13959000,
-    "size_offline": 239124632,
+    "sha256": "2D3789E6AAC7C939BC736C3B7A3EF8DB230BB20BA1C097C77EBDF024D3ABCE1C",
+    "sha256_offline": "3F1F877A76E0554565DC2FCA196CD46CCF56C2CA9B40B4C8E0DB58C05D8EBCAD",
+    "size": 13961784,
+    "size_offline": 239130848,
     "standardDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "standardOfflineDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "standardSha256": "F7B398269B1BD1954D63A54E60D86FD49FB53766ADAEAA3D772ED3A9810FDD47",
-    "standardSha256Offline": "8645AD547794ACCCE39253A32110D159C699276C88013D8DE965BE894CBEA25D",
-    "standardSize": 13959000,
-    "standardSizeOffline": 239124632,
+    "standardSha256": "2D3789E6AAC7C939BC736C3B7A3EF8DB230BB20BA1C097C77EBDF024D3ABCE1C",
+    "standardSha256Offline": "3F1F877A76E0554565DC2FCA196CD46CCF56C2CA9B40B4C8E0DB58C05D8EBCAD",
+    "standardSize": 13961784,
+    "standardSizeOffline": 239130848,
     "notice": "SignReady keeps itself up to date automatically: improvements and fixes install quietly in the background with progress shown at the bottom of the window, with no reinstall needed.",
-    "releaseNotes": "SignReady now opens the Telangana UBD Portal inside a built-in IE11-compatible UBD Browser with live portal status and top-right DSC token status, adds one-click Send Logs across Support/Settings/Logs to help diagnose token issues faster, and replaces legacy Installation IDs with a consistent hardware-based PC ID across updates and Windows reinstalls (alongside all single-signer v1.0.20, IST clock sync, and Windows 7/8 Read Token fixes)."
+    "releaseNotes": "SignReady opens Telangana UBD inside a built-in IE11 UBD Browser that dynamically scales to fit full-screen, normal, or smaller windows cleanly with live portal & DSC token status; displays live Portal Status directly on the Home screen after setup; adds one-click Send Logs across Support, Settings & Logs; updates sidebar icons; and standardizes a consistent hardware-based Installation ID across updates and Windows reinstalls."
 }
