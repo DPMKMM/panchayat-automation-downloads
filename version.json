@@ -14,5 +14,5 @@
     "standardSize": 13969592,
     "standardSizeOffline": 239131128,
     "notice": "SignReady keeps itself up to date automatically: improvements and fixes install quietly in the background with progress shown at the bottom of the window, with no reinstall needed.",
-    "releaseNotes": "SignReady v2.0.1.1 (2026.12.20-R5) adds automatic background Windows tray notifications when new updates release (clickable toast with chime, checks every 5 minutes even when SignReady is closed), displays the complete build version everywhere including the Update prompt, and enables per-PC targeted test updates from both Admin portals."
+    "releaseNotes": "SignReady v2.0.1.1 (2026.12.20-R5) adds automatic background Windows tray notifications when new updates release (clickable toast with chime, checks every 5 minutes even when SignReady is closed), displays the complete build version everywhere including the Update prompt, and improves update reliability and stability."
 }
