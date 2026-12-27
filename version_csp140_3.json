@@ -1,18 +1,18 @@
 {
     "version": "2.0.1.1",
-    "build": "2026.12.20-R5",
+    "build": "2026.12.27-R5",
     "downloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "offlineDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "sha256": "9F8F396E0FE85E3B9F17E96A59326B817B04EB38A5B92A126D024E2AB45D64DA",
-    "sha256_offline": "97F3C2CAF5049021B185AE22AB3014831AC9D41A40A5117DF87995AED9EA2CAA",
-    "size": 13969592,
-    "size_offline": 239131128,
+    "sha256": "15536A5B0D1563B9C87CC99E8D2419175092A8C99FCA6A737D744E4E370CC862",
+    "sha256_offline": "EE9891E742B024C521F151858C53203D9A95FEEDF4628C4183E93F55671A8A01",
+    "size": 14022280,
+    "size_offline": 239185440,
     "standardDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "standardOfflineDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "standardSha256": "9F8F396E0FE85E3B9F17E96A59326B817B04EB38A5B92A126D024E2AB45D64DA",
-    "standardSha256Offline": "97F3C2CAF5049021B185AE22AB3014831AC9D41A40A5117DF87995AED9EA2CAA",
-    "standardSize": 13969592,
-    "standardSizeOffline": 239131128,
+    "standardSha256": "15536A5B0D1563B9C87CC99E8D2419175092A8C99FCA6A737D744E4E370CC862",
+    "standardSha256Offline": "EE9891E742B024C521F151858C53203D9A95FEEDF4628C4183E93F55671A8A01",
+    "standardSize": 14022280,
+    "standardSizeOffline": 239185440,
     "notice": "SignReady keeps itself up to date automatically: improvements and fixes install quietly in the background with progress shown at the bottom of the window, with no reinstall needed.",
-    "releaseNotes": "SignReady v2.0.1.1 (2026.12.20-R5) adds automatic background Windows tray notifications when new updates release (clickable toast with chime, checks every 5 minutes even when SignReady is closed), displays the complete build version everywhere including the Update prompt, and improves update reliability and stability."
+    "releaseNotes": "SignReady v2.0.1.1 (2026.12.27-R5) replaces old token drivers with the current ones, includes UBD Signer 1.0.21, clearly shows when a setup is not finished and what is missing, adds a Tools window (print spooler fix, old Windows 11 right-click menu), no longer closes browser windows you already had open, and improves Windows 7 support."
 }
