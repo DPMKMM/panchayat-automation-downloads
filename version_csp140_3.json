@@ -1,18 +1,18 @@
 {
     "version": "2.0.1.1",
-    "build": "2026.12.27-R5",
+    "build": "2026.12.29-R6",
     "downloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "offlineDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "sha256": "15536A5B0D1563B9C87CC99E8D2419175092A8C99FCA6A737D744E4E370CC862",
-    "sha256_offline": "EE9891E742B024C521F151858C53203D9A95FEEDF4628C4183E93F55671A8A01",
-    "size": 14022280,
-    "size_offline": 239185440,
+    "sha256": "B99D2DDDFCDFA7854F4BA895563F1FFCE306ED48767D478A63CB18113E92D67D",
+    "sha256_offline": "AD59EEF771C1857DD6452CE17AA15261617916394689ACC3C421925F1A981038",
+    "size": 14027128,
+    "size_offline": 239193472,
     "standardDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup.exe",
     "standardOfflineDownloadUrl": "https://www.panchayatautomation.in/download/SignReady_Setup_Offline.exe",
-    "standardSha256": "15536A5B0D1563B9C87CC99E8D2419175092A8C99FCA6A737D744E4E370CC862",
-    "standardSha256Offline": "EE9891E742B024C521F151858C53203D9A95FEEDF4628C4183E93F55671A8A01",
-    "standardSize": 14022280,
-    "standardSizeOffline": 239185440,
+    "standardSha256": "B99D2DDDFCDFA7854F4BA895563F1FFCE306ED48767D478A63CB18113E92D67D",
+    "standardSha256Offline": "AD59EEF771C1857DD6452CE17AA15261617916394689ACC3C421925F1A981038",
+    "standardSize": 14027128,
+    "standardSizeOffline": 239193472,
     "notice": "SignReady keeps itself up to date automatically: improvements and fixes install quietly in the background with progress shown at the bottom of the window, with no reinstall needed.",
-    "releaseNotes": "SignReady v2.0.1.1 (2026.12.27-R5) replaces old token drivers with the current ones, includes UBD Signer 1.0.21, clearly shows when a setup is not finished and what is missing, adds a Tools window (print spooler fix, old Windows 11 right-click menu), no longer closes browser windows you already had open, and improves Windows 7 support."
+    "releaseNotes": "SignReady v2.0.1.1 (2026.12.29-R6) removes the manual signing confirmation popup, adds automatic issue-only signing health checks (UBD COM and eGramSwaraj NICDSign Yes/No readiness and error alerts with zero sign counts or personal data), and updates registration wording."
 }
